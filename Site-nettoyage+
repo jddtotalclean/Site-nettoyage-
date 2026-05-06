@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JDD Total Clean | Nettoyage Professionnel Belgique</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fb;
+  color: #222;
+}
+
+/* HEADER */
+header {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+header img {
+  width: 100px;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-weight: normal;
+  margin-bottom: 25px;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  padding: 14px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 8px;
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: white;
+}
+
+.btn-dark {
+  background: white;
+  color: #0f172a;
+}
+
+/* SECTION */
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 15px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.service {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* CTA */
+.cta {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: auto;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+footer {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* FLOAT */
+.whatsapp-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #25D366;
+  color: white;
+  padding: 14px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png" alt="Logo JDD Total Clean">
+
+  <h1>JDD Total Clean</h1>
+  <h2>Nettoyage professionnel en Belgique</h2>
+
+  <a class="btn btn-whatsapp"
+     href="https://wa.me/32483558874?text=Bonjour%20je%20souhaite%20un%20devis"
+     target="_blank">
+     📲 WhatsApp
+  </a>
+
+  <a class="btn btn-dark" href="#services">
+     Nos services
+  </a>
+</header>
+
+<section id="services">
+  <h2>Nos services</h2>
+
+  <div class="services">
+    <div class="service">Nettoyage après chantier</div>
+    <div class="service">Bureaux professionnels</div>
+    <div class="service">Cuisine & hotte</div>
+    <div class="service">Sinistres</div>
+    <div class="service">Nettoyage Diogène</div>
+    <div class="service">Déménagement</div>
+    <div class="service">Terrasses</div>
+    <div class="service">Nettoyage entreprise</div>
+  </div>
+</section>
+
+<section>
+  <h2>Demande de devis</h2>
+
+  <div class="cta">
+    <p style="margin-bottom:15px;">
+      Envoyez-nous votre demande directement via WhatsApp.
+    </p>
+
+    <a class="btn btn-whatsapp"
+       href="https://wa.me/32483558874?text=Bonjour%20JDD%20Total%20Clean,%20je%20souhaite%20un%20devis.%20Type:%20...%20Ville:%20..."
+       target="_blank">
+       📲 Demander un devis
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2026 JDD Total Clean
+</footer>
+
+<a class="whatsapp-float"
+   href="https://wa.me/32483558874?text=Bonjour%20je%20souhaite%20un%20devis"
+   target="_blank">
+  WhatsApp
+</a>
+
+</body>
+</html>
